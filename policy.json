@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "candidateRepository": "https://github.com/gosplash/splash-release-candidate-fixture",
+  "baselineCommit": "af22d2a65b62cb80eb8edbac61f3792ecb0d6f8a",
+  "baselineAnalysisId": "splash-analysis-v1:sha256:1f159f914cbd57141cf1d72bef6ca29caf92d472c00291b3f9fd42f092a02e3e",
+  "sourceRoot": "app",
+  "entry": "app/main.splash",
+  "preserve": [
+    "privilegedReachability"
+  ],
+  "modules": [
+    {
+      "path": "inventory.splash",
+      "module": "inventory"
+    }
+  ],
+  "verifierUrl": "https://github.com/gosplash/splash-release-candidate-fixture/releases/download/auth004-verifier-dafaf21/splash-linux-amd64",
+  "verifierSha256": "ceb58aedff33426b664f4dc58b1339cfd58fdfabb427751fbf395e498e170745"
+}
