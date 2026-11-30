@@ -6,7 +6,8 @@
   "sourceRoot": "app",
   "entry": "app/main.splash",
   "preserve": [
-    "privilegedReachability"
+    "privilegedReachability",
+    "inferredEffects"
   ],
   "modules": [
     {
